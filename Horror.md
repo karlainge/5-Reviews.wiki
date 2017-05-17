@@ -10,15 +10,15 @@ After a space merchant vessel perceives an unknown transmission as distress call
 
 ### Actors
 
-Tom Skerritt	... Dallas
-Sigourney Weaver	... Ripley
-Veronica Cartwright	... Lambert
-Harry Dean Stanton	... Brett
-John Hurt	... Kane
-Ian Holm	... Ash
-Yaphet Kotto	... Parker
-Bolaji Badejo	... Alien
-Helen Horton	... Mother (voice)
+1. Tom Skerritt	... Dallas
+1. Sigourney Weaver	... Ripley
+1. Veronica Cartwright	... Lambert
+1. Harry Dean Stanton	... Brett
+1. John Hurt	... Kane
+1. Ian Holm	... Ash
+1. Yaphet Kotto	... Parker
+1. Bolaji Badejo	... Alien
+1. Helen Horton	... Mother (voice)
 
 ### Director
 
