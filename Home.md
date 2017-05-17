@@ -35,14 +35,14 @@ Actors and directors will also be added to the website with some bio
 * Westerns
 
 ## Films for project
-Actions
-Horror
-	- I spit on your grave
-	- Sinsiter
-	- Alien - sci fi
-	- The Omen
-	- The Invitation
+1. Actions
+1. Horror
+*       - I spit on your grave
+* 	- Sinsiter
+* 	- Alien - sci fi
+* 	- The Omen
+* 	- The Invitation
 	
-Sci-fiction
-Martial Arts
-Animation
+1. Sci-fiction
+1. Martial Arts
+1. Animation
