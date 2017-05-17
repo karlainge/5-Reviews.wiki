@@ -38,11 +38,11 @@ Actors and directors will also be added to the website with some bio
 1. Actions
 1. Horror
 
-*       - I spit on your grave
-* 	- Sinsiter
-* 	- Alien - sci fi
-* 	- The Omen
-* 	- The Invitation
+* I spit on your grave
+* Sinsiter
+* Alien - sci fi
+* The Omen
+* The Invitation
 	
 1. Sci-fiction
 1. Martial Arts
