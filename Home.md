@@ -33,3 +33,16 @@ Actors and directors will also be added to the website with some bio
 * War
 * Epics/Historical
 * Westerns
+
+## Films for project
+Actions
+Horror
+	- I spit on your grave
+	- Sinsiter
+	- Alien - sci fi
+	- The Omen
+	- The Invitation
+	
+Sci-fiction
+Martial Arts
+Animation
