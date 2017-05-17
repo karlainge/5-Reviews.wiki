@@ -45,5 +45,14 @@ Actors and directors will also be added to the website with some bio
 * The Invitation
 	
 1. Sci-fiction
+Tron
+Serenity
+Rogue One A star wars story
+Star wars New hope
+2001 Space odyssey
+Close Encounters
+Blade Runner
+Alien: Covenant
+
 1. Martial Arts
 1. Animation
