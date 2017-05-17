@@ -17,19 +17,19 @@ Actors and directors will also be added to the website with some bio
 ## Beth
 
 ### Genre Tags
-Action
-Horror
-Sci-Fiction
-Comedy
-Drama
-Romance
-Fantasy
-Thriller
-Musical
-Martial Arts
-Animation
-Adventure
-Crime
-War
-Epics/Historical
-Westerns
+* Action
+* Horror
+* Sci-Fiction
+* Comedy
+* Drama
+* Romance
+* Fantasy
+* Thriller
+* Musical
+* Martial Arts
+* Animation
+* Adventure
+* Crime
+* War
+* Epics/Historical
+* Westerns
