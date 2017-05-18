@@ -10,14 +10,14 @@ After a space merchant vessel perceives an unknown transmission as distress call
 
 ### Actors
 
-1. Tom Skerritt	... Dallas
-1. Sigourney Weaver	... Ripley
-1. Veronica Cartwright	... Lambert
-1. Harry Dean Stanton	... Brett
-1. John Hurt	... Kane
-1. Ian Holm	... Ash
-1. Yaphet Kotto	... Parker
-1. Bolaji Badejo	... Alien
+1. ![](https://images-na.ssl-images-amazon.com/images/M/MV5BNzY3Mjk5MTMyMl5BMl5BanBnXkFtZTYwMjUxMTc1._V1_UX32_CR0,0,32,44_AL_.jpg)Tom Skerritt	... Dallas
+1. ![](https://images-na.ssl-images-amazon.com/images/M/MV5BMTk1MTcyNTE3OV5BMl5BanBnXkFtZTcwMTA0MTMyMw@@._V1_UY44_CR0,0,32,44_AL_.jpg)Sigourney Weaver	... Ripley
+1. ![](https://images-na.ssl-images-amazon.com/images/M/MV5BOTg2NDE0MDkyOV5BMl5BanBnXkFtZTgwMDI1MzUyMDI@._V1_UY44_CR0,0,32,44_AL_.jpg)Veronica Cartwright	... Lambert
+1. ![](https://images-na.ssl-images-amazon.com/images/M/MV5BMTkyMDYyMTQ2Ml5BMl5BanBnXkFtZTYwMjU2NjE0._V1_UX32_CR0,0,32,44_AL_.jpg)Harry Dean Stanton	... Brett
+1. ![](https://images-na.ssl-images-amazon.com/images/M/MV5BMTM1NTgyMTAyOV5BMl5BanBnXkFtZTcwMTE4MjQwNA@@._V1_UX32_CR0,0,32,44_AL_.jpg)John Hurt	... Kane
+1. ![](https://images-na.ssl-images-amazon.com/images/M/MV5BMTI0ODA2MjM2NF5BMl5BanBnXkFtZTYwNDg5NDIz._V1_UX32_CR0,0,32,44_AL_.jpg)Ian Holm	... Ash
+1. ![](https://images-na.ssl-images-amazon.com/images/M/MV5BMTM1NzU1NTQwOF5BMl5BanBnXkFtZTcwMzI4OTgwMw@@._V1_UY44_CR3,0,32,44_AL_.jpg)Yaphet Kotto	... Parker
+1. ![](https://images-na.ssl-images-amazon.com/images/M/MV5BNzc3NTY1NzY2MV5BMl5BanBnXkFtZTcwMjEzMjcxOA@@._V1_UY44_CR1,0,32,44_AL_.jpg)Bolaji Badejo	... Alien
 1. Helen Horton	... Mother (voice)
 
 ### Director
