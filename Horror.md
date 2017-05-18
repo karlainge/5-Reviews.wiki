@@ -70,7 +70,7 @@ While attending a dinner party at his former home, a man thinks his ex-wife and 
 
 Karyn Kusama
 
-#Sinister
+# Sinister
 ![](https://images-na.ssl-images-amazon.com/images/M/MV5BMjI5MTg1Njg0Ml5BMl5BanBnXkFtZTcwNzg2Mjc4Nw@@._V1_UX182_CR0,0,182,268_AL_.jpg)
 
 Washed-up true-crime writer Ellison Oswalt finds a box of super 8 home movies that suggest the murder he is currently researching is the work of a serial killer whose work dates back to the 1960s.
