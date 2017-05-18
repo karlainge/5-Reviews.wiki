@@ -1,8 +1,7 @@
-![](https://images-na.ssl-images-amazon.com/images/M/MV5BNDNhN2IxZWItNGEwYS00ZDNhLThiM2UtODU3NWJlZjBkYjQxXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SY1000_CR0,0,681,1000_AL_.jpg)# Alien
-
-## Description
+![](https://images-na.ssl-images-amazon.com/images/M/MV5BNDNhN2IxZWItNGEwYS00ZDNhLThiM2UtODU3NWJlZjBkYjQxXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_UY268_CR0,0,182,268_AL_.jpg)# Alien
 
 After a space merchant vessel perceives an unknown transmission as distress call, its landing on the source moon finds one of the crew attacked by a mysterious life-form, and they soon realize that its life cycle has merely begun.
+
 
 ## Release Date
 
@@ -22,9 +21,9 @@ After a space merchant vessel perceives an unknown transmission as distress call
 
 ### Director
 
-Ridley Scott
+![](https://images-na.ssl-images-amazon.com/images/M/MV5BMjAwMzc0NjY3OF5BMl5BanBnXkFtZTcwNTU0MjQ1Mw@@._V1_UY317_CR8,0,214,317_AL_.jpg)Ridley Scott
 
-# The Omen
+![](https://images-na.ssl-images-amazon.com/images/M/MV5BODE2ODQ5MzYyNl5BMl5BanBnXkFtZTgwODc1Mjc1MDE@._V1_UX182_CR0,0,182,268_AL_.jpg)# The Omen
 
 Mysterious deaths surround an American ambassador. Could the child that he is raising actually be the Antichrist? The Devil's own son?
 
@@ -46,7 +45,7 @@ Mysterious deaths surround an American ambassador. Could the child that he is ra
 
 Richard Donner
 
-# The Invitation
+![](https://images-na.ssl-images-amazon.com/images/M/MV5BMTkzODMwNDkzOF5BMl5BanBnXkFtZTgwNDA4NzA1ODE@._V1_UY268_CR1,0,182,268_AL_.jpg)# The Invitation
 
 While attending a dinner party at his former home, a man thinks his ex-wife and her new husband have sinister intentions for their guests.
 
@@ -67,7 +66,7 @@ While attending a dinner party at his former home, a man thinks his ex-wife and 
 
 Karyn Kusama
 
-# Sinister
+![](https://images-na.ssl-images-amazon.com/images/M/MV5BMjI5MTg1Njg0Ml5BMl5BanBnXkFtZTcwNzg2Mjc4Nw@@._V1_UX182_CR0,0,182,268_AL_.jpg)# Sinister
 
 Washed-up true-crime writer Ellison Oswalt finds a box of super 8 home movies that suggest the murder he is currently researching is the work of a serial killer whose work dates back to the 1960s.
 
@@ -88,7 +87,7 @@ Washed-up true-crime writer Ellison Oswalt finds a box of super 8 home movies th
 
 Scott Derrickson
 
-# I spit on your grave
+![](https://images-na.ssl-images-amazon.com/images/M/MV5BMTkxMTE3NzEzMl5BMl5BanBnXkFtZTcwMzc4MTU2Mw@@._V1_UX182_CR0,0,182,268_AL_.jpg)# I spit on your grave
 
 A writer who is brutalized during her cabin retreat seeks revenge on her attackers, who left her for dead.
 
