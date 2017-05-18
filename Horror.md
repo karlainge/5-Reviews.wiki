@@ -34,13 +34,13 @@ Mysterious deaths surround an American ambassador. Could the child that he is ra
 
 ### Actors
 
-Gregory Peck ... Robert Thorn
-Lee Remick ... Katherine Thorn
-David Warner ... Jennings
-Billie Whitelaw ... Mrs. Baylock
-Harvey Stephens ... Damien
-Patrick Troughton ...	Father Brennan
-Martin Benson ... Father Spiletto
+1. Gregory Peck ... Robert Thorn
+1. Lee Remick ... Katherine Thorn
+1. David Warner ... Jennings
+1. Billie Whitelaw ... Mrs. Baylock
+1. Harvey Stephens ... Damien
+1. Patrick Troughton ...	Father Brennan
+1. Martin Benson ... Father Spiletto
 
 ### Director
 
@@ -56,12 +56,12 @@ While attending a dinner party at his former home, a man thinks his ex-wife and 
 
 ### Actors
 
-Logan Marshall-Green ... Will
-Emayatzy Corinealdi ... Kira
-Aiden Lovekamp ... Ty
-Michelle Krusiec ... Gina
-Mike Doyle ... Tommy
-Jordi Vilasuso ... Miguel
+1. Logan Marshall-Green ... Will
+1. Emayatzy Corinealdi ... Kira
+1. Aiden Lovekamp ... Ty
+1. Michelle Krusiec ... Gina
+1. Mike Doyle ... Tommy
+1. Jordi Vilasuso ... Miguel
 
 ### Director
 
@@ -77,12 +77,12 @@ Washed-up true-crime writer Ellison Oswalt finds a box of super 8 home movies th
 
 ### Actors
 
-Ethan Hawke ... Ellison Oswalt
-Juliet Rylance ... Tracy
-Fred Dalton Thompson ... Sheriff
-James Ransone ... Deputy
-Michael Hall D'Addario ... Trevor
-Clare Foley ... Ashley
+1. Ethan Hawke ... Ellison Oswalt
+1. Juliet Rylance ... Tracy
+1. Fred Dalton Thompson ... Sheriff
+1. James Ransone ... Deputy
+1. Michael Hall D'Addario ... Trevor
+1. Clare Foley ... Ashley
 
 ### Director
 
@@ -98,14 +98,14 @@ A writer who is brutalized during her cabin retreat seeks revenge on her attacke
 
 ### Actors
 
-Sarah Butler ... Jennifer
-Jeff Branson ... Johnny
-Andrew Howard ... Storch
-Daniel Franzese	... Stanley
-Rodney Eastman ... Andy
-Chad Lindberg ... Matthew
-Tracey Walter ... Earl
-Mollie Milligan	... Mrs. Storch
+1. Sarah Butler ... Jennifer
+1. Jeff Branson ... Johnny
+1. Andrew Howard ... Storch
+1. Daniel Franzese	... Stanley
+1. Rodney Eastman ... Andy
+1. Chad Lindberg ... Matthew
+1. Tracey Walter ... Earl
+1. Mollie Milligan	... Mrs. Storch
 
 ### Director
 
