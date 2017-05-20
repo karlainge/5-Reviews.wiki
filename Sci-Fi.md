@@ -45,3 +45,47 @@ Douglas Rain ... HAL 9000 (voice)
 Stanley Kubrick
 
 # Blade Runner
+
+A blade runner must pursue and try to terminate four replicants who stole a ship in space and have returned to Earth to find their creator.
+
+## Release Date
+
+9 September 1982
+
+### Actors
+
+Harrison Ford ... Rick Deckard
+Rutger Hauer ... Roy Batty
+Sean Young ... Rachael
+Edward James Olmos ... Gaff
+M. Emmet Walsh ... Bryant
+Daryl Hannah ... Pris
+William Sanderson ... J.F. Sebastian
+Brion James ... Leon Kowalski
+Joe Turkel ... Dr. Eldon Tyrell
+Joanna Cassidy ... Zhora
+
+### Director
+
+Ridley Scott
+
+# Serenity
+
+The crew of the ship Serenity try to evade an assassin sent to recapture one of their members who is telepathic.
+
+## Release Date
+
+7 October 2005
+
+### Actors
+
+Nathan Fillion ... Mal
+Gina Torres ... Zoë
+Alan Tudyk ... Wash
+Morena Baccarin	... Inara
+Adam Baldwin ... Jayne
+Jewel Staite ... Kaylee
+Sean Maher ... Simon
+Summer Glau ...	River
+
+### Director
