@@ -49,3 +49,35 @@ Earth's mightiest heroes must come together and learn to fight as a team if they
 ### Director
 
 Joss Whedon
+
+# Guardians of the Galaxy Vol. 2
+![](https://images-na.ssl-images-amazon.com/images/M/MV5BMTg2MzI1MTg3OF5BMl5BanBnXkFtZTgwNTU3NDA2MTI@._V1_UX182_CR0,0,182,268_AL_.jpg)
+
+The team have some struggles as they meet some new people and interact with old adversaries.
+
+## Release Date
+
+28 April 2017
+
+### Actors
+
+1. Chris Pratt	... Peter Quill / Star-Lord
+1. Zoe Saldana	... Gamora
+1. Dave Bautista	... Drax
+1. Vin Diesel	... Baby Groot (voice)
+1. Bradley Cooper	... Rocket (voice)
+1. Michael Rooker	... Yondu
+1. Karen Gillan	... Nebula
+1. Pom Klementieff	... Mantis
+1. Sylvester Stallone	... Stakar Ogord
+1. Kurt Russell	... Ego
+
+### Director
+
+James Gunn
+
+
+
+
+
+
