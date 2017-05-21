@@ -22,3 +22,30 @@ After returning to the criminal underworld to repay a debt, John Wick discovers 
 
 Chad Stahelski
 
+# The Avengers
+![](https://images-na.ssl-images-amazon.com/images/M/MV5BMTk2NTI1MTU4N15BMl5BanBnXkFtZTcwODg0OTY0Nw@@._V1_UX182_CR0,0,182,268_AL_.jpg)
+
+Earth's mightiest heroes must come together and learn to fight as a team if they are to stop the mischievous Loki and his alien army from enslaving humanity.
+
+## Release Date
+
+26 April 2012
+
+### Actors
+
+1. Robert Downey Jr.	... Tony Stark / Iron Man
+1. Chris Evans	... Steve Rogers / Captain America
+1. Mark Ruffalo	... Bruce Banner / The Hulk
+1. Chris Hemsworth	... Thor
+1. Scarlett Johansson	... Natasha Romanoff / Black Widow
+1. Jeremy Renner	... Clint Barton / Hawkeye
+1. Tom Hiddleston	... Loki
+1. Clark Gregg	... Agent Phil Coulson
+1. Cobie Smulders	... Agent Maria Hill
+1. Stellan Skarsgård	... Dr. Erik Selvig
+1. Samuel L. Jackson	... Nick Fury
+1. Gwyneth Paltrow	... Pepper Potts
+
+### Director
+
+Joss Whedon
