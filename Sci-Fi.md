@@ -89,3 +89,11 @@ Sean Maher ... Simon
 Summer Glau ...	River
 
 ### Director
+
+Joss Whedon
+
+# Alien Covenant
+
+The crew of a colony ship, bound for a remote planet, discover an uncharted paradise with a threat beyond their imagination, and must attempt a harrowing escape.
+
+## Release
