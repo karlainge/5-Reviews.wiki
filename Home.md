@@ -16,3 +16,7 @@ My part will be to add the comments on all pages as well as being able to reply.
 
 Actors and directors will also be added to the website with some bio
 
+I have created login/registration functionality
+
+I have added a good deal of text/images to the forms
+
