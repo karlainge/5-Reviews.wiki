@@ -7,7 +7,8 @@ The project will be a film review website.
 My part of the film will be about tagging the films in there genre While tagging the films it should start filtering the films from best to worst Also filtering it alphabetically and release date order Me and Freddy will create a page for films, stories, gossip
 
 ## Beth
-I will be creating a 'League Table' for all of the films which will enable the user to see which film(s) are currently the highest or lowest rated. I will be creating models and scaffolded items. I will be adding all the films manually to the table.
+I will be creating a set of descriptions including release dates and genre's for the films. I will be creating models and scaffolded items. I will also be adding all the films manually to the table. I have created more than one controller and model. I have also managed to sort out issues that I was having.
+
 ## Freddy
 
 My part will be to add the comments on all pages as well as being able to reply. The moderator will also need the ability to delete comments and block users.
